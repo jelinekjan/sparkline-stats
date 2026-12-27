@@ -6,12 +6,12 @@ Website: [sparklinestats.com](https://sparklinestats.com)
 
 ## What it shows
 
-- **Corner readout:** a small table under the minimap with your DPS, HPS, XP and gold, now and over your last hours of play.
+- **Corner readout:** a small table under the minimap with your DPS and HPS, XP and gold per hour, now and over your last hours of play.
 - **Graphs:** XP, DPS with HPS and gold for your last hour of play, on the colour of the zone you were in.
-- **Strip:** up to three wide charts for a longer look back.
+- **Strip:** up to three wide charts for your last 1, 4, 8 or 24 hours of play.
 - **Zone statistics:** time, XP, DPS and gold for every zone your character has been to.
-- **Party meter:** a bar for everyone in your party, raid or battleground group, with damage or with healing and dispels.
-- **Scorecard:** two big numbers, XP and gold, that you can read in the middle of a pull.
+- **Party meter:** a bar for everyone in your party, raid or battleground group, with damage or with healing and dispels. The numbers stay after you leave the group, and a right-click reports them to party, guild, say or yell.
+- **Scorecard:** two big numbers, XP and gold per hour, that you can read in the middle of a pull.
 - **Session summary and fight log:** how your evening went, and your last 50 fights.
 - **Sharing:** one line to your group, guild or a chat channel. Nothing is sent unless you choose it.
 
@@ -21,7 +21,7 @@ The addon keeps its data in your game folder and sends nothing anywhere.
 
 ## Download and install
 
-Download the current version from [sparklinestats.com/download](https://sparklinestats.com/download). From the next version on, the zip will also be here, under [Releases](https://github.com/jelinekjan/sparkline-stats/releases).
+Download the current version from [sparklinestats.com/download](https://sparklinestats.com/download) or from [Releases](https://github.com/jelinekjan/sparkline-stats/releases) here on GitHub. It is the same zip, and its name starts with `SparklineStats-`.
 
 1. Close the game.
 2. Unpack the zip into the `Interface\AddOns` folder of your game client. You should end up with `Interface\AddOns\SparklineStats\SparklineStats.toc`.

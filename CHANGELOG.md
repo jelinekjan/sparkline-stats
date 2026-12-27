@@ -2,6 +2,35 @@
 
 What is new in each version of the Sparkline Stats addon, newest first.
 
+## 0.5.2 (2026-12-27)
+
+XP per hour, 1 to 24 hours in the strip, and a party meter that stays after the group.
+
+### Added
+
+- The strip can look back 1, 4, 8 or 24 hours of play. Click 1h, 4h, 8h or 24h above a chart and all the charts switch. It starts at 4 hours, as before, and the addon remembers your choice. A column stands for 1, 2, 4 or 12 minutes. Until now the addon kept only your last 5 hours minute by minute, so after the update 8h and 24h fill up as you play.
+- Right-click the party meter for a menu that reports what the window shows to your party (or raid or battleground), guild, say or yell. Say and yell get one line with as many of the first players as fit into it, the others a line for each player; from a raid it is the first five. The 15 seconds between shares apply here too.
+- Reset in the same menu starts Total of the party meter again at once, without a question. The last three fights stay.
+- The addon shows its version: in the first row of its settings, and next to its name when you hover the minimap button.
+
+### Changed
+
+- XP is now per hour instead of per minute, like gold: in the readout, the scorecard, the graphs, the strip, the zone table, the session summary and the lines you share. The numbers are 60 times higher, so 390 XP/min is now 23.4k XP/h. A column of the graphs is still one minute, and hovering it still shows the XP you gained in that minute.
+- The party meter stays on the screen after you leave the group, with Total and the last three fights, also after you log out and in, until you close it with its cross or a new group begins. Report is grey without a group, but the right-click menu still reports to guild, say and yell.
+- The scorecard hides XP when you gained none in the last 15 minutes of play. The gold stays where it is, and your next XP brings the number back.
+- At the maximum level, or with XP gain turned off, XP is now gone from the last two places that still showed it: the zone table and the card after a level-up.
+- The charts of the strip are a fifth narrower than in 0.5.1.
+- On Forever and Retail, the rows of the fight log no longer light up under the mouse, because a click on them does nothing there. The numbers and the share icons still appear.
+- The command /sparkline debug is gone. The addon now keeps only a short record of its own errors and starts, without the names of characters or realms, and cuts an older, longer one down to that.
+
+### Fixed
+
+- Party meter: Report no longer sends a list of zeros when nobody in the group has done any damage yet.
+- Party meter on Forever and Retail: a boss fight could include the pause before the pull. Its length and the length of Total came out too long, and everyone's DPS and HPS too low.
+- On Forever and Retail, healing and damage that the game counted after your last fight could still be lost when you logged out. It now belongs to the session you just ended.
+- On Forever and Retail, the addon could read zero for you around a loading screen, although the game's meter had your numbers. It now finds them.
+- When you logged in during a flight, the rest of the flight counted for the zone below you. Now the whole flight belongs to the zone you left.
+
 ## 0.5.1 (2026-12-27)
 
 The party meter with bars, now in raids and battlegrounds too, and a much wider strip.

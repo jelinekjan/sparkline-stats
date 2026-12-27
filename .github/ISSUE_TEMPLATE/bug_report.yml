@@ -1,0 +1,59 @@
+name: Bug report
+description: Something in the addon is wrong or does not work.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the report. If a number looks odd, the [help page](https://sparklinestats.com/help) may already explain it.
+
+        **This page is public.** Please do not attach your `SavedVariables` files: they contain the names of your characters. If you want to send one, write to support@sparklinestats.com.
+  - type: input
+    id: version
+    attributes:
+      label: Addon version
+      description: "It is in the name of the zip you downloaded, and in the line \"## Version\" of the file SparklineStats.toc in the addon's folder."
+      placeholder: "for example 0.5.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: client
+    attributes:
+      label: Game client
+      options:
+        - Forever
+        - Retail
+        - Classic Era
+        - Burning Crusade Classic Anniversary
+        - Mists of Pandaria Classic
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What did you see, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen again
+      description: What were you doing? For example alone, in a party or in a raid, in a dungeon, on a flight path, right after logging in.
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Error message
+      description: If the game showed a Lua error, paste its text here.
+      render: text
+    validations:
+      required: false
+  - type: textarea
+    id: more
+    attributes:
+      label: Screenshot and other addons
+      description: Drag a screenshot here if you have one. If other addons might play a part, name them.
+    validations:
+      required: false

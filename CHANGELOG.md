@@ -1,0 +1,166 @@
+# Changelog
+
+What is new in each version of the Sparkline Stats addon, newest first.
+
+## 0.5.1 (2026-12-27)
+
+The party meter with bars, now in raids and battlegrounds too, and a much wider strip.
+
+### Added
+
+- The party meter now also works in raid groups of up to 40 players and in battlegrounds. The window shows the first ten players and, when you are not one of them, your own bar with your place below them; the mouse wheel scrolls to the others. Total is your visit to the raid or the battleground, and a party that turns into a raid keeps its numbers.
+- Report in a raid sends the first five players to the raid chat, or to the instance chat in a battleground. Shift-click it for the complete report: healing lists only the healers, damage everyone else. Long reports go out one line a second, so a full raid takes about 40 seconds, and a new fight ends the report.
+
+### Changed
+
+- The party meter shows bars instead of a table of numbers: one for each member in the colour of their class, the highest at the top, with the total and the value per second. The button at the top switches between Damage and Healing, which also shows dispels. Click the line under the title to go from Total to each of the last three fights. Report sends what the window shows.
+- The cross of the party meter now hides the window only until your next group. To switch it off for good, untick Show party meter in the right-click menu or in the settings.
+- The Reset button of the party meter is now Reset party meter in the Data section of the settings. It starts Total again after its own confirmation and leaves the last three fights.
+- The charts of the strip are about three times as wide and look like the ones in the graph window: columns with the 15- and 60-minute averages as lines, and the zones as coloured bands behind them. XP is stacked by kind, HPS sits on top of DPS, and gold has two lines. When the charts do not fit on your screen, they all get narrower, so you always see the whole strip.
+- The list of supporters has a page of its own in the game's settings: Supporters, right under Sparkline Stats in Options > AddOns. Addon supporters in the right-click menu still opens the window.
+- The right-click menu and the menu of the third share icon are now the addon's own, with the same entries as before. Ticking a box leaves the menu open. The addon no longer uses the menus the game shares with all addons, because that may be what caused errors in the right-click menus of other players in dungeons.
+- The party meter and the scorecard start in a slightly different place, further from the right edge of the screen. If you have moved them, they stay where you put them.
+
+### Fixed
+
+- On Forever and Retail, the damage of your first fight could come out too low after you had played another character, or after the game had reset its own damage meter, when your group was already fighting.
+- Party meter: a group member the game could not name yet was listed as Unknown. Now they get their bar as soon as the game knows their name.
+- On the Classic clients, clicking a long fight in the fight log now opens the graph window even when the strip shows its DPS and HPS chart.
+
+## 0.5.0 (2026-12-27)
+
+A party meter, a new look of the strip, a scorecard and the list of supporters.
+
+### Added
+
+- Party meter: in a party of up to five players, a small window shows what every member did: damage, DPS, healing, HPS and dispels, in total and in the last three fights, highest DPS first. Total is the dungeon you are in, or outside a dungeon the time since you joined the group; its Reset button starts it again. The window opens by itself in a party and hides when you are alone or in a raid. Switch it off with its cross, in the right-click menu or in the settings.
+- On Classic Era, Burning Crusade Classic Anniversary and Mists of Pandaria Classic the party meter counts during the fight. On Forever and Retail the game hides these numbers from addons until the fight is over, so it says Fight in progress and shows the numbers afterwards.
+- Party report: Total and each of the fights have two buttons, Damage and Healing, which send that part to the party chat, a heading and one line for each member. A report counts as one share for the 15 seconds between shares.
+- Scorecard: two large numbers in the bottom right corner of the screen, your XP per minute over the last 15 minutes and your gold per hour over the last hour of play. At the maximum level it shows only the gold. It is on after the update; drag it where you want it, or hide it in the right-click menu or in the settings.
+- List of supporters in the addon: Addon supporters in the right-click menu now opens a window with the names, and the settings panel has a Supporters section for it. The names come with each version, and nothing is downloaded. In this version the list is still empty.
+
+### Changed
+
+- The strip has a new look: up to three small charts side by side, XP, Gold and DPS with HPS. A cross in the corner of each chart switches it off; the others keep their size and the strip gets narrower. New installations start with all three charts. After an update the strip stays as you had it, and it switches on only when the addon can tell that you have never changed its settings.
+- XP by kind: the addon now goes by the game's own message about each XP gain, when it can read it. A message that names an enemy makes the XP Kills, even when your group finishes the enemy long after your own fight. XP for discovering a place counts as Other, even right after a fight.
+- On a flight path the zone no longer changes on the way. The whole flight belongs to the zone you left, and the new zone begins when you land.
+- A fight shorter than 5 seconds shows only its damage and healing in the fight log and in the line you share, without DPS and HPS. Your DPS and HPS over time still count it.
+- An HPS below 1 is now a dash in the fight log, in the hover texts of the graphs and the strip, and above the strip's DPS and HPS chart.
+
+## 0.4.2 (2026-12-27)
+
+Gold per hour, sharing every 15 seconds and a reset for the fight log.
+
+### Added
+
+- Gold per hour for every zone: the zone table has a new Gold/h column, worked out over all the time you have spent in the zone. The graph window is a little wider for it.
+- Reset fight log in the Data section of the settings: it empties the list of your fights after its own confirmation, and on the Classic clients also deletes the kept curves of long fights. Your other numbers stay.
+
+### Changed
+
+- Gold is measured per hour instead of per minute, over your last 15 minutes, 1 hour, 4 hours and 8 hours of play. In the readout it is the last row, Gold/h, with a header line of its own; the now and 24h values of gold are gone. The gold the addon has already recorded counts in the new windows.
+- The gold graph and the strip's Gold chart now draw gold per hour as two lines, the 15-minute and the 1-hour average, without columns or a line for single minutes.
+- The session summary, the Gold line you share and the hover text of the minimap button show gold per hour too. The summary and the shared line write it by size: from 10 gold only gold (12g), from 1 gold gold and silver (2g 4s), below that also copper (45s 17c). Total amounts are still written in full.
+- You can share once every 15 seconds (it was once a minute), still counted together for every icon, menu and channel.
+
+### Fixed
+
+- On Forever and Retail, a fight during which the game resets its own damage meter was left out. It now counts from the reset on: the damage, the healing and the time after it.
+- On Forever and Retail, DPS and HPS are more exact around /reload, logging out and in, changing characters, loading screens and dungeon doors. A fight that ends as you go through a dungeon's door belongs to the place you came from, and when the game's meter reads wrong for a moment, the addon would rather count too little than too much.
+- On Forever and Retail, the live DPS and HPS could show the numbers of your previous fight. While the game keeps counting in that fight's record, they now show a dash.
+- A fight without any damage or healing could be late in the fight log, or missing, when the game's meter read zero just then. It is now there with its length.
+- Dungeon in the Share menu: when you leave a dungeon for a moment and come back, the time outside no longer counts, so it does not lower the dungeon's XP per minute.
+
+## 0.4.1 (2026-12-26)
+
+Fixes for sharing, healing, XP by kind, deaths and dungeons.
+
+### Changed
+
+- Share icons and the entries of the share menus no longer show a box with the line's text when you hover them: it covered the open menu. Clicking a grey icon still tells you in your chat window why you cannot share yet.
+- The readout hides its HPS row when every value in it is below 1, and the lines you share and the session summary leave out an HPS below 1. The fight log and the graphs still show it.
+
+### Fixed
+
+- Every entry in the menu of the third share icon now works, including the chat channels. In 0.4.0 the menu often closed before your click, and mostly only the first entry went through.
+- On Forever and Retail, damage and healing the game counted after your last fight was lost when you typed /reload or logged out. It now goes to your next fight, or to the session you just ended.
+- XP for discovering a place right after a fight could count as Kills. While you have rested XP, it now counts as Other.
+- A death could count twice when the game briefly reported your ghost as alive.
+- Dungeon in the Share menu: a dungeon now ends when you stay logged out for more than 15 minutes (it used to go on even a day later), and a visit without a fight or XP no longer replaces your last dungeon.
+
+## 0.4.0 (2026-12-23)
+
+Share icons, a gold graph, the fight log and XP by kind.
+
+### Added
+
+- Share icons: the readout, the graphs, the strip, the zone table, the session summary and the fight log have three small icons. G sends to your guild and P to your party at once; the third opens a menu with Say, Yell and the chat channels you are in. Hover an icon to see where the line goes and its exact text. Turn them off with Show share icons in the settings.
+- Gold per minute graph in the graph window, under the DPS graph: the change of your money in each minute, with a zero line when a minute went below zero, and lines for the 15- and 60-minute averages.
+- Fight log: your last 50 fights with how long ago, zone, length, DPS, HPS and damage; fights longer than a minute are marked. Open it with Fight log in the right-click menu or /sparkline fights.
+- Fight view on Classic Era, Burning Crusade Classic Anniversary and Mists of Pandaria Classic: when a fight lasts more than a minute, the DPS graph and the strip's DPS and HPS chart show that fight second by second, with a 20-second rolling average, and switch back a minute after it ends. Click a long fight in the fight log to see it again. Forever and Retail do not give addons the numbers for this, so there the fight log lists the numbers only.
+- XP by kind: the columns of the XP graph are stacked into kills, rested bonus, quests and other, hovering a minute lists them, and the session summary has an XP by kind line. Your total XP and XP per minute stay the same.
+- Addon supporters and Support this addon in the right-click menu and in the Web section of the settings panel. Like the other links, they show the address of a page on the website, ready to copy.
+
+### Changed
+
+- You can share at most once a minute in total (it was once every ten seconds), whichever icon, menu or channel you use. The Share menu can also send to the chat channels you are in.
+- A line shared from a dungeon includes your HPS when you healed there.
+- The list of names is gone from the settings panel: the list of supporters is now on the website only.
+
+### Fixed
+
+- Entering a dungeon could count the damage of earlier fights a second time, when the game's damage meter briefly read zero and then its old total again.
+- A death could count twice when your dead character left the group and the game moved it, alive, to a graveyard outside the dungeon.
+
+## 0.3.1 (2026-12-22)
+
+Licence files and the Sponsors section.
+
+### Changed
+
+- The download now carries the licence files: the addon's code is under the MIT License, and the name Sparkline Stats and the logo are not covered by it.
+- The list of names in the settings panel is now called Sponsors. It shows the names from the list on the website, names only, once there are any.
+
+## 0.3.0 (2026-12-22)
+
+A 24-hour column, the strip chart and a minimap button.
+
+### Added
+
+- 24h column in the corner readout: DPS, HPS, XP per minute and gold per minute over your last 24 hours of play, worked out the same way as the 15- and 60-minute values. After updating, it starts with the minutes the addon already kept and fills up as you play.
+- Strip chart: a low, wide floating strip with up to three charts, XP, Gold and DPS with HPS, for your last 4 hours of play. A thin line shows each minute and a thick curve the 15-minute rolling average, coloured by the zone you were in. Switch each chart on in the right-click menu (Strip) or in the settings; /sparkline strip shows or hides the XP chart.
+- Minimap button: left-click opens or closes the graphs, right-click opens the menu, and you can drag it around the edge of the minimap. Hovering it shows your current numbers. Hide it in the settings or with /sparkline minimap.
+
+### Changed
+
+- The addon now keeps 255 minutes of minute data (4 hours and 15 minutes) instead of 120, and hourly totals for your last 24 hours of play.
+- Reset timeline also clears the strip and the 24-hour averages.
+- The right-click menu opens from the strip and the minimap button too, and has a Strip submenu.
+- The corner readout is wider for its fourth column, so the graph window's default place is now a little further to the left.
+
+## 0.2.0 (2026-12-22)
+
+Session summary, healing per second and gold per minute.
+
+### Added
+
+- Session summary: a window with your play time, levels gained, XP, damage, healing, fights, quests turned in, gold, deaths and the zone you spent most time in. It opens when you log out or quit, and any time with /sparkline session or from the menu. You can turn the logout window off in the settings.
+- Healing per second (HPS): an HPS row in the corner readout while your character has healed in the last hour, healing stacked on top of damage in the DPS graph, and HPS lines for the 15- and 60-minute averages.
+- Gold per minute and total gold: a Gold/min row in the corner readout (now, 15m, 60m), a Gold column in the zone table, and the gold you gained or spent in the session summary.
+
+### Fixed
+
+- Right after logging in, the game sometimes reports the continent instead of the zone. The addon now waits for the real zone and never records a continent as a zone; old continent entries are removed.
+
+## 0.1.0 (2026-12-21)
+
+First version.
+
+### Added
+
+- Corner readout: your DPS and XP per minute, now, over the last 15 minutes and over the last 60 minutes.
+- Graph window: XP per minute and DPS for the last hour of play, minute by minute, with lines for the 15- and 60-minute averages and a background coloured by the zone you were in.
+- Zone statistics for each character: time, XP, XP per minute and DPS per zone, kept for the character's whole history.
+- Sharing to chat: one-line reports (pace, this level, session, zone, dungeon) to guild, party, say or yell, and an optional card after a level-up from level 10 when you are in a guild.
+- Settings panel in Options > AddOns > Sparkline Stats, a right-click menu and the /sparkline command.
+- Built for Forever, Retail, Classic Era, Burning Crusade Classic Anniversary and Mists of Pandaria Classic.

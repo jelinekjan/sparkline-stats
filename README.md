@@ -12,7 +12,7 @@ Website: [sparklinestats.com](https://sparklinestats.com)
 
 ## What it shows
 
-- **Corner readout:** a small table under the minimap with your DPS and HPS, XP and gold per hour, now and over your last hours of play.
+- **Corner readout:** a small table by the minimap with your DPS and HPS, XP and gold per hour, now and over your last hours of play.
 - **Graphs:** XP, DPS with HPS and gold for your last hour of play, on the colour of the zone you were in.
 - **Strip:** up to three wide charts for your last 1, 4, 8 or 24 hours of play.
 - **Zone statistics:** time, XP, DPS and gold for every zone your character has been to.

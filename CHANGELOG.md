@@ -2,6 +2,32 @@
 
 What is new in each version of the Sparkline Stats addon, newest first.
 
+## 0.5.3 (2026-12-28)
+
+The party meter counts on when a player is replaced, the strip fits smaller screens, and two more parts have a cross.
+
+### Added
+
+- The scorecard and the corner readout have a cross that hides them. Show scorecard and Show corner readout in the right-click menu or in the settings bring them back.
+- The Report button of the party meter has a hover text in a party and without a group too. It says where the report goes, and that a right-click reports elsewhere.
+
+### Changed
+
+- When three charts of the strip would take more than 60% of your screen's width, the whole strip is now drawn smaller: width, height and text together. Until now only the charts got narrower, once they did not fit. The corner of the strip stays where you put it, and on a wide screen nothing changes.
+- The charts of the strip are now directly in the right-click menu, as Strip: XP, Strip: Gold and Strip: DPS and HPS. The Strip submenu is gone.
+- In a party, Total of the party meter now has everyone who did something, also the players who left, even when that makes more than five. A member who has done nothing yet is there only while there is room. Report sends the same list; with six players or more it goes out one line a second.
+- On the Classic clients, the strip now starts under your player frame and the corner readout to the left of the minimap. If you have moved them, they stay where you put them; Reset positions takes them to the new places.
+- Gold per hour over the last 8 hours no longer jumps each time an hour of play ends. For a character you played with 0.5.1 or older, this begins once the addon has 8 hours of play minute by minute.
+- The Pace line you share leaves out values that are 0. When no value is left, you cannot share it.
+- While you wait for the next share, the third share icon counts down the seconds.
+- When a message has nowhere to go, for example because you are not in a group, the addon now says that first, and not how many seconds you have to wait. Report of the party meter then also tells you to right-click the meter for guild, say or yell.
+
+### Fixed
+
+- Party meter on Forever and Retail: when a player left the group and another one took the place, the meter stopped counting until the game's own damage meter was reset. Now it goes on, and the lengths of boss fights are right in such a group too.
+- Party meter on Forever and Retail: the beginning of your group's first fight could be missing when the game's own damage meter was empty before it.
+- On the Classic clients, the hit that starts a fight was missing from your damage, because the game puts you in combat only after it. Your hits and your pets' from the 2 seconds before a fight now count in it, also in the party meter.
+
 ## 0.5.2 (2026-12-27)
 
 XP per hour, 1 to 24 hours in the strip, and a party meter that stays after the group.

@@ -1,6 +1,12 @@
 # Sparkline Stats
 
-A World of Warcraft addon with simple stats: where you level fastest, which zones bring the most gold, and what your group does in dungeons and raids. Install it, log in and play. The numbers are already there.
+Simple stats for World of Warcraft. Install the addon, log in and play. The numbers are already there.
+
+**[Download](https://sparklinestats.com/download)** · **[Help](https://sparklinestats.com/help)** · **[Report a bug](https://github.com/jelinekjan/sparkline-stats/issues/new/choose)**
+
+- **Simple by design.** No setup, no pages of options. It works the moment you log in.
+- **Know where to level and where the gold is.** Every zone you play gets its own XP and gold per hour.
+- **Dungeon and raid stats for your whole group.** Damage, healing and dispels for everyone in the group, and one click posts the results to group chat.
 
 Website: [sparklinestats.com](https://sparklinestats.com)
 

@@ -34,7 +34,7 @@ Download the current version from [sparklinestats.com/download](https://sparklin
 2. Unpack the zip into the `Interface\AddOns` folder of your game client. You should end up with `Interface\AddOns\SparklineStats\SparklineStats.toc`.
 3. Start the game. Type `/sparkline`, or click the minimap button, to open the graphs.
 
-The [download page](https://sparklinestats.com/download) lists the folder for each client: Forever, Retail, Classic Era, Burning Crusade Classic Anniversary and Mists of Pandaria Classic. So far I have played the addon only on Forever, Classic Era and Burning Crusade Classic Anniversary. If something looks wrong on another client, please report it.
+The [download page](https://sparklinestats.com/download) lists the folder for each client: Forever, Retail, Classic Era, Burning Crusade Classic Anniversary and Mists of Pandaria Classic. I have tested the addon on all five. On Retail the game's own damage meter starts at level 10, so DPS, HPS and the party meter start there too. If something looks wrong on yours, please report it.
 
 What changed in each version is in [CHANGELOG.md](CHANGELOG.md).
 

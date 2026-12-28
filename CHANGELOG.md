@@ -169,12 +169,12 @@ Share icons, a gold graph, the fight log and XP by kind.
 
 ## 0.3.1 (2026-12-22)
 
-Licence files and the Sponsors section.
+Licence files and the list of supporters.
 
 ### Changed
 
 - The download now carries the licence files: the addon's code is under the MIT License, and the name Sparkline Stats and the logo are not covered by it.
-- The list of names in the settings panel is now called Sponsors. It shows the names from the list on the website, names only, once there are any.
+- The list of names in the settings panel shows the names from the list on the website, names only, once there are any.
 
 ## 0.3.0 (2026-12-22)
 

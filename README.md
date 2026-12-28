@@ -2,7 +2,7 @@
 
 Simple stats for World of Warcraft. Install the addon, log in and play. The numbers are already there.
 
-**[Download](https://sparklinestats.com/download)** · **[Help](https://sparklinestats.com/help)** · **[Report a bug](https://github.com/jelinekjan/sparkline-stats/issues/new/choose)**
+**[Download](https://sparklinestats.com/download)** · **[Help](https://sparklinestats.com/help)** · **[Report a bug](https://github.com/jelinekjan/sparkline-stats/issues/new/choose)** · **[Support this addon](https://sparklinestats.com/support)**
 
 - **Simple by design.** No setup, no pages of options. It works the moment you log in.
 - **Know where to level and where the gold is.** Every zone you play gets its own XP and gold per hour.
@@ -33,7 +33,7 @@ Download the current version from [sparklinestats.com/download](https://sparklin
 2. Unpack the zip into the `Interface\AddOns` folder of your game client. You should end up with `Interface\AddOns\SparklineStats\SparklineStats.toc`.
 3. Start the game. Type `/sparkline`, or click the minimap button, to open the graphs.
 
-The [download page](https://sparklinestats.com/download) lists the folder for each client: Forever, Retail, Classic Era, Burning Crusade Classic Anniversary and Mists of Pandaria Classic. So far I have played the addon only on Forever. If something looks wrong on another client, please report it.
+The [download page](https://sparklinestats.com/download) lists the folder for each client: Forever, Retail, Classic Era, Burning Crusade Classic Anniversary and Mists of Pandaria Classic. So far I have played the addon only on Forever and Classic Era. If something looks wrong on another client, please report it.
 
 What changed in each version is in [CHANGELOG.md](CHANGELOG.md).
 

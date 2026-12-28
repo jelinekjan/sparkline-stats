@@ -48,7 +48,7 @@ Issues are public. Please do not attach your `SavedVariables` files, because the
 Support from players keeps Sparkline Stats growing. Pick what suits you:
 
 - **Card:** [sparklinestats.com/support](https://sparklinestats.com/support)
-- **PayPal:** [support@sparklinestats.com](https://www.paypal.com/donate/?business=support%40sparklinestats.com&currency_code=USD&item_name=Sparkline%20Stats)
+- **PayPal:** support@sparklinestats.com<br>[![Support this addon with PayPal](https://img.shields.io/badge/PayPal-Support_this_addon-0070ba?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/donate/?business=support%40sparklinestats.com&currency_code=USD&item_name=Sparkline%20Stats)
 - **Bitcoin (BTC):** `bc1qawqncura8cf3f20sg8r9pgrxm3f6e274ew7qn0`
 - **Ethereum (ETH):** `0xe05cB560Bd01dD13A87d3462D44977154d3d48C3`
 

@@ -4,7 +4,7 @@ What is new in each version of the Sparkline Stats addon, newest first.
 
 ## 0.5.3 (2026-12-28)
 
-The party meter counts on when a player is replaced, the strip fits smaller screens, and two more parts have a cross.
+The party meter keeps counting when a player is replaced, the strip fits smaller screens, and two more parts have a cross.
 
 ### Added
 

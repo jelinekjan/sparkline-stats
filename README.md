@@ -14,12 +14,13 @@ Website: [sparklinestats.com](https://sparklinestats.com)
 
 - **Corner readout:** a small table by the minimap with your DPS and HPS, XP and gold per hour, now and over your last hours of play.
 - **Graphs:** XP, DPS with HPS and gold for your last hour of play, on the colour of the zone you were in.
-- **Strip:** up to three wide charts for your last 1, 4, 8 or 24 hours of play.
+- **Strip:** up to three wide charts for your last 1, 4, 8 or 24 hours of play. Drag their edges to change their size.
 - **Zone statistics:** time, XP, DPS and gold for every zone your character has been to.
 - **Party meter:** a bar for everyone in your party, raid or battleground group, with damage or with healing and dispels. The numbers stay after you leave the group, and a right-click reports them to party, guild, say or yell.
 - **Scorecard:** two big numbers, XP and gold per hour, that you can read in the middle of a pull.
 - **Session summary and fight log:** how your evening went, and your last 50 fights.
 - **Sharing:** one line to your group, guild or a chat channel. Nothing is sent unless you choose it.
+- **Eleven languages:** English, German, Spanish (EU and Latin America), French, Italian, Brazilian Portuguese, Korean, Simplified and Traditional Chinese and Czech. The addon starts in the language of your game; you can pick another one in the settings. What it sends to other players is always in English.
 
 On Forever and Retail the game gives addons damage numbers once a fight is over, so that is when they appear. How every number is worked out is on the [help page](https://sparklinestats.com/help).
 
@@ -33,7 +34,7 @@ Download the current version from [sparklinestats.com/download](https://sparklin
 2. Unpack the zip into the `Interface\AddOns` folder of your game client. You should end up with `Interface\AddOns\SparklineStats\SparklineStats.toc`.
 3. Start the game. Type `/sparkline`, or click the minimap button, to open the graphs.
 
-The [download page](https://sparklinestats.com/download) lists the folder for each client: Forever, Retail, Classic Era, Burning Crusade Classic Anniversary and Mists of Pandaria Classic. So far I have played the addon only on Forever and Classic Era. If something looks wrong on another client, please report it.
+The [download page](https://sparklinestats.com/download) lists the folder for each client: Forever, Retail, Classic Era, Burning Crusade Classic Anniversary and Mists of Pandaria Classic. So far I have played the addon only on Forever, Classic Era and Burning Crusade Classic Anniversary. If something looks wrong on another client, please report it.
 
 What changed in each version is in [CHANGELOG.md](CHANGELOG.md).
 

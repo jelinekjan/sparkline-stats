@@ -2,6 +2,33 @@
 
 What is new in each version of the Sparkline Stats addon, newest first.
 
+## 0.6.0 (2026-12-28)
+
+The addon speaks eleven languages, you choose the size of the strip, and healing right after a fight counts for that fight.
+
+### Added
+
+- Besides English, the addon now speaks German, Spanish (EU and Latin America), French, Italian, Brazilian Portuguese, Korean, Simplified and Traditional Chinese and Czech. It starts in the language of your game. Language in the settings picks another one for all your characters, from those your game can show; the addon asks first and then reloads the interface for you. What it sends to other players is always in English.
+- You can change the size of the strip. Drag the right edge of a chart to make that chart wider or narrower, or the bottom right corner of the strip to make all the charts taller or shorter. The handles appear when you hover the strip, unless you locked the position or you are in combat. Double-click a handle for the default size.
+- Strip range in the right-click menu switches the strip between 1, 4, 8 and 24 hours, like a click above a chart.
+
+### Changed
+
+- Each character now remembers its own range of the strip and which of its charts are on. A character that has not chosen yet starts with what you had before.
+- A column of the strip now stands for as many minutes as the width of its chart needs, from 1 to 48, and the hover text says how many. At the default width nothing changes.
+- When you click another range during a fight, it lights up at once. The charts follow after the fight.
+- When the strip is in the upper half of the screen, its hover text opens below it and no longer covers the charts.
+- The strip has a new default place near the top right corner of the screen, and on the Classic clients the corner readout has one below it. When you update from 0.5.3, your windows stay where they are, even if you have never moved them; Reset positions takes them to the new places.
+- The numbers of your last group are now gone from the party meter only when your new group has its first fight. If the new group ends before that, they come back.
+- The session summary leaves out Levels gained when it would say +0.0.
+
+### Fixed
+
+- On Forever and Retail, healing in the first seconds after a fight was added to your next fight. Now it belongs to the fight that has just ended, as in the game's own damage meter.
+- Show party meter stayed ticked after you closed the window with its cross, so it took two clicks to bring it back. Now the cross takes the tick away too, and one click is enough.
+- After a large quest, the average line could run along the top edge of the XP graph. Now the scale leaves room for it, in the strip and in the graph window.
+- A thin light line could appear between two columns of the same zone in the strip.
+
 ## 0.5.3 (2026-12-28)
 
 The party meter keeps counting when a player is replaced, the strip fits smaller screens, and two more parts have a cross.

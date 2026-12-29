@@ -2,6 +2,40 @@
 
 What is new in each version of the Sparkline Stats addon, newest first.
 
+## 0.6.1 (2026-12-29)
+
+The graph window shows up to your whole history, each chart of the strip has its own range, and the party meter also works without a group.
+
+### Added
+
+- The graph window can show your last 1, 4, 8 or 24 hours of play or, with All-time, everything since you first played the character with the addon. Click a range at the top: the graphs, the legend and the zone table all follow, and each character remembers its choice. It starts at 1 hour, as before. The addon now keeps this history for good. Of play before this update it knows only up to your last 25 hours in detail; older columns show the average of each level, without zone colours.
+- The party meter also works without a group, with one bar for you. Total is your visit to the dungeon you are in, elsewhere your time without a group. If you do not want it, untick Show party meter in the right-click menu or in the settings.
+- You can send your zones to guild or party. The G and P icons at the zone table, and Share > Zone in the right-click menu, now send the five zones where you spent the most time, a line for each, in the range chosen in the graph window. Shift-click sends all eight. Say, yell and chat channels still get one line about the zone you are in.
+- A small lock beside the cross of each window, the scorecard, the corner readout and the strip locks just that part. The lock of the strip keeps its size too. Lock position in the right-click menu or in the settings still locks or unlocks everything at once.
+- A click on the scorecard opens or closes the graph window, like a click on the corner readout.
+- A chart with no data yet no longer stays empty without a word: it counts down to its first data, or says that DPS and HPS begin with your next fight.
+
+### Changed
+
+- Each chart of the strip has its own range: a click on 1h, 4h, 8h or 24h switches only that chart. Strip range in the right-click menu switches all of them. After the update all three start with the range the character had.
+- The zone table shows the range chosen in the graph window. The numbers it had until now, for the character's whole history, are under All-time.
+- The graphs and the strip show HPS only for a character that heals, and leave out DPS for one that does almost nothing but heal.
+- After you leave a group, its numbers stay in the party meter until you do something in a fight of your own. The group's total stays even then, as Last group: click the line under the title to get to it. It is gone when another group has its first fight.
+- The handles for the size of the strip are easier to see: lighter, over the whole height of the strip, and yellow under the mouse.
+- When you lose the connection and log in again within 15 minutes, your session goes on. Until now a new one began.
+- On Forever and Retail, when you leave combat and come back while your group is still fighting, HPS in the now column shows your healing over the group's whole fight instead of a dash.
+- New default places: on the Classic clients the strip is narrower and leaves the target frame free, with the corner readout under it, and on Retail the strip is a little lower and further from the minimap. When you update, everything stays where you have it; Reset positions takes it to the new places.
+
+### Fixed
+
+- Choosing another language no longer reloads the interface by itself: the game does not allow addons to do that, so the Reload button did not work. The addon now tells you to type /reload. The language also changes with your next login.
+- On Retail, a character that reached level 10 had no DPS, HPS or party meter until the next /reload or login. Now they start right away. Below level 10 the DPS charts and the party meter say No damage data yet, with the game's reason.
+- Zones that touch in a graph, in its legend or in the zone table could have the same colour or one that looked almost the same. Now the zone where you have spent less time gets another colour. Some of your zones may change colour after the update.
+- After a break, the first XP columns could all be cut off at the same height. Now the scale leaves room for them. The same goes for DPS.
+- A narrowed chart of the strip could have an empty strip at its left edge. Now its columns always fill it.
+- When you made a chart wider with the strip at the right edge of the screen, the strip moved to the left. Now it stays where it is, and the chart grows only as far as there is room.
+- Messages that count down the seconds said "in 1 seconds". In Brazilian Portuguese, raid had the wrong gender.
+
 ## 0.6.0 (2026-12-28)
 
 The addon speaks eleven languages, you choose the size of the strip, and healing right after a fight counts for that fight.

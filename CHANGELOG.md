@@ -2,6 +2,32 @@
 
 What is new in each version of the Sparkline Stats addon, newest first.
 
+## 0.6.2 (2026-12-30)
+
+In a raid your numbers reach the whole raid, a flight counts for the zone where you land, and the party meter no longer counts pauses as combat.
+
+### Added
+
+- The game's own list of addons describes Sparkline Stats in the language of your game, in all the game's languages the addon speaks.
+
+### Changed
+
+- The time on a flight path now counts for the zone where you land, not for the one you left: in the zone table, in the colours of the graphs and in the session summary. It moves there when you land, also after a /reload or a logout on the way. Earlier flights stay as they are.
+- In a raid group, To party is now To raid and the icon P is R: your numbers reach the whole raid, not only your own subgroup. In a battleground they go to the battleground chat.
+- In a battleground, the party meter's report and your zones are a heading and at most five lines, also with Shift.
+- In a battleground the party meter shows only Total, for the whole visit. The group fights there almost without a pause, so its last three fights said little. On the Classic clients the numbers there come after each of your fights, not during it.
+- In a dungeon, a raid or a battleground the title of the party meter is just the name of the place, so a long name fits better.
+- The cross and the lock of the corner readout are level with its column headings.
+
+### Fixed
+
+- On Forever and Retail, Total and the length of a fight in the party meter could be far too long after a pause, for example in a battleground or with a boss after a break, and DPS and HPS too low. Now only the time the group really fought counts. A Total that is too long already stays so until a new group, a new visit or Reset in the right-click menu of the window.
+- On the Classic clients, healing in the first 5 seconds after a fight was lost. Now it belongs to that fight, as on Forever and Retail, in the party meter for everyone in the group.
+- After slow play, new XP and DPS columns could all be cut off at the same height. Now the scale follows your latest columns.
+- The zone you are in could change its colour while you were there. Now it keeps it, and a zone that looks too much like it gets another one.
+- The fight log could open over the graph window when you had moved that window. Now it opens beside it, unless you have moved the fight log yourself.
+- The names of supporters could have boxes in place of letters the game's font cannot show. Now the addon writes the nearest plain letter.
+
 ## 0.6.1 (2026-12-29)
 
 The graph window shows up to your whole history, each chart of the strip has its own range, and the party meter also works without a group.

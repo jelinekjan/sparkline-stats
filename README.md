@@ -19,7 +19,7 @@ Website: [sparklinestats.com](https://sparklinestats.com)
 - **Party meter:** a bar for everyone in your party, raid or battleground group, with damage or with healing and dispels. The group's total stays after you leave, and a right-click reports it to party, guild, say or yell. On your own the meter shows your numbers.
 - **Scorecard:** two big numbers, XP and gold per hour, that you can read in the middle of a pull. A click opens the graphs.
 - **Session summary and fight log:** how your evening went, and your last 50 fights.
-- **Sharing:** your numbers to your group, guild or a chat channel, and your zones to your guild or party. Nothing is sent unless you choose it.
+- **Sharing:** your numbers to your group, guild or a chat channel, and your zones to your guild or group. Nothing is sent unless you choose it.
 - **Eleven languages:** English, German, Spanish (EU and Latin America), French, Italian, Brazilian Portuguese, Korean, Simplified and Traditional Chinese and Czech. The addon starts in the language of your game; you can pick another one in the settings. What it sends to other players is always in English.
 
 On Forever and Retail the game gives addons damage numbers once a fight is over, so that is when they appear. How every number is worked out is on the [help page](https://sparklinestats.com/help).

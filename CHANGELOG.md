@@ -2,6 +2,27 @@
 
 What is new in each version of the Sparkline Stats addon, newest first.
 
+## 0.6.3 (2026-12-30)
+
+You can share your XP and gold right from the scorecard, a fight right after a flight counts for the zone where you land, and the party meter keeps fights it used to lose.
+
+### Added
+
+- The scorecard has the same share icons as the corner readout: hover it to see them. They send its two numbers to your guild, party or raid, to say, yell or a chat channel, for example "Sparkline Stats: XP/h 57k current - Gold/h 12.6g last hour". A number that is 0 or not shown is left out, so at the maximum level only the gold goes out. Show share icons in the settings turns them off together with the others.
+
+### Changed
+
+- On the Classic clients, Total of the party meter in a battleground now grows every second while you fight, not only when the fight ends.
+
+### Fixed
+
+- A fight that began in the first moment after you landed from a flight path stayed with the zone you had left: its row in the fight log and the healing right after it, on Retail also its damage, healing and time in combat. Now all of it counts for the zone where you landed. Rows that are already in your fight log stay as they are.
+- On Forever and Retail, the party meter lost a whole fight when you reloaded the interface more than once during it. Now the fight counts, and only once.
+- On Retail, your last fight was missing from the party meter when you left the group within about two seconds after it. Now it counts for that group or, when the game no longer shows what the others did, for you alone.
+- On Retail, the party meter missed your dispels in a fight without damage or healing right after you logged in. Now they count, a moment after the fight.
+- In a battleground, the hover text of the Report button said "Report to the raid". Now it says "Report to the battleground", which is where the numbers go.
+- The description of Show share icons in the settings said that everything goes out in one line. Now it says that the zone table sends a line for each zone to guild, party or raid.
+
 ## 0.6.2 (2026-12-30)
 
 In a raid your numbers reach the whole raid, a flight counts for the zone where you land, and the party meter no longer counts pauses as combat.

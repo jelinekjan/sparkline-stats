@@ -13,7 +13,7 @@ body:
     attributes:
       label: Addon version
       description: "It is in the first row of the addon's settings (Options > AddOns > Sparkline Stats) and next to the addon's name when you hover the minimap button. Versions before 0.5.2 do not show it; look at the name of the zip you downloaded."
-      placeholder: "for example 0.6.2"
+      placeholder: "for example 0.6.3"
     validations:
       required: true
   - type: dropdown

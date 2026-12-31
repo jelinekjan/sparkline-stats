@@ -2,6 +2,36 @@
 
 What is new in each version of the Sparkline Stats addon, newest first.
 
+## 0.7.0 (2026-12-31)
+
+The addon now tracks your honor and your reputation with each faction, in a battleground your kills and honor take the place of gold, and at the maximum level honor or reputation takes the place of XP.
+
+### Added
+
+- Honor per hour. While you gain honor, the corner readout has a row Honor/h for your last 15 minutes, 1 hour, 4 hours and 8 hours of play, and the graph window a graph of honor: from kills, awarded and other, with the 15 and 60 minute averages. On Classic Era the game only estimates the honor of a kill, so the number is marked est.
+- Reputation by faction. The graph window shows every faction you gain or lose reputation with, losses below the line. Hover a column for the amounts and for the time to the next standing at the pace of the time shown. The scorecard lists up to three factions under its numbers, with their reputation per hour over your last 15 minutes of play.
+- At the maximum level, or with XP gain switched off, honor takes the place of XP in the strip, the graph window and the scorecard. When you gained no honor in that time, it is reputation, and without either the place stays empty.
+- In a battleground your kills take the place of gold on the scorecard, and the gold chart of the strip and of the graph window makes room for your honor there. Only kills that gave honor count, so the game's scoreboard can show more. On the Classic clients the columns have the class colours of the players you killed. On Forever and Retail they show honor from kills and awarded honor, and after the match the hover text lists the deaths of the enemy team by class. Gold comes back when you leave.
+- New charts for the strip: Strip: Honor, Strip: Reputation and, on Forever, Strip: Rank Points, in the right-click menu and in the settings. The strip holds at most three charts, so switch one off first.
+- The session summary has rows for honor, honorable kills and up to five factions, on Forever and Retail also for the deaths of the enemy team by class.
+- The graphs of honor, reputation and the battleground have share icons, for example "Sparkline Stats: Warsong Gulch 12m - 9 kills, 640 honor". The scorecard is now under Share in the right-click menu, too.
+
+### Changed
+
+- The lines of the corner readout, the DPS graph and the gold graph are easier to read and say which time they are about, for example "Sparkline Stats: XP/h 186k current, 169.2k average - Gold/h 16.2g last hour, 6g average - 302 DPS - 402 HPS". Current is your last 15 minutes of play, average your last 4 hours. In the line of the DPS graph, Current is the zone you are in.
+- The zone table no longer sends DPS to guild, party or raid. To say, yell or a chat channel it sends the zone you are in, in the same words as the corner readout and with numbers from that zone alone.
+- The lines of the corner readout, the DPS graph and your current zone leave out a DPS or HPS that hardly counts, such as the few hits of a healer.
+- In a battleground the scorecard sends only your XP, because it does not show gold there.
+- In a battleground the right-click menu of the party meter says Report to Battleground, which is where the numbers go.
+- When you reach the maximum level, XP disappears from the corner readout and the scorecard at once, even in combat. The strip and the graph window follow after the fight.
+- German, Italian, Spanish, Brazilian Portuguese and Traditional Chinese use more of the words players use themselves.
+
+### Fixed
+
+- On Forever and Retail, when you reloaded the interface in the middle of a fight, the rest of that fight was missing from your own numbers. Now all of it counts, once, and the time the interface needs to load does not lower your DPS and HPS. In the fight log such a fight can have more than one row.
+- On Retail, when you went straight from one group to another, or joined a group right after a fight of your own, the first fight with the new group could be missing from the party meter. Now it counts.
+- On Retail, dispels of your own fight were lost when you reloaded the interface right after it, and after Reset they could turn up in your next fight. Now they stay with their fight.
+
 ## 0.6.3 (2026-12-30)
 
 You can share your XP and gold right from the scorecard, a fight right after a flight counts for the zone where you land, and the party meter keeps fights it used to lose.

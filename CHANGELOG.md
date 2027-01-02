@@ -2,6 +2,32 @@
 
 What is new in each version of the Sparkline Stats addon, newest first.
 
+## 0.7.1 (2027-01-02)
+
+From level 20 the addon tells your guild about your new levels by itself, a click on a chart of the strip opens just that graph, and the numbers and averages follow the hours you choose.
+
+### Added
+
+- Click a chart of the strip to open it alone in the graph window: twice as high, with its legend and the zone table, and with the same hours as in the strip. Another click closes it, and a click on another chart switches to that one. You can choose other hours there; the strip and the window with all the graphs keep theirs. A click on the corner readout or on the scorecard shows all the graphs again. The click works in combat and with a locked strip, too; in combat the graph takes in new data after the fight.
+
+### Changed
+
+- From level 20 the addon tells your guild about a new level by itself, in one line, for example "Sparkline Stats: level 56 in 7h 30m - 24.1k XP/h, 7.6g/h". This is on after the update, unless you had chosen Never. To switch it off, untick Level-up to guild under Sharing in the settings (right-click menu > Settings). The line goes only to your guild, after the fight and at most once in ten minutes, and it leaves the gold out when you spent more than you earned. The first time, a message only you can see says that it went out and where to switch it off. The card that asked you after a new level is gone.
+- The number above a chart of the strip is now your average over the hours chosen above it, not always over your last 15 minutes of play. The two average lines follow the same hours, in the strip and in the graph window: one is the average over a quarter of them, the other over all of them, so 1 and 4 hours when you choose 4h. The corner readout and the scorecard keep their times.
+- What you share from a graph is from the hours you chose for it and says so, for example "Sparkline Stats: level 56, 50% - XP/h 30.4k last 4 hours" or "Sparkline Stats: Gold/h 7.6g last 4 hours - session 1g 20s".
+- The reputation graph has a line for each of the four factions that changed the most. It starts at zero and adds up what you gain, a loss takes it down, and nothing is cut off at the top any more. Hover it for what came in at that moment and the total so far, for the other factions too.
+- Each faction keeps its colour: the same in the strip, in the graph window and over any hours. Only when two factions in one graph would have the same colour does the one that changed less get another one there.
+- The labels of the scorecard are just XP/h, Gold/h and Honor/h. Hover it to see which time the numbers are from.
+- In the game's own list of addons, the description now mentions your honor and reputation, too.
+
+### Fixed
+
+- On Forever and Retail, DPS and HPS below 1,000 in the now column had decimals during a fight and could be cut off. Now they are whole numbers.
+- On Forever and Retail, when you reloaded the interface during a battleground, kills that gave no honor were counted as well. Now a kill counts only when honor came with it.
+- Awarded in the legend of the honor graph was cut off. Now the whole word fits, in every language.
+- A search in the game's settings could end with a message that Sparkline Stats had been blocked. Now the addon's buttons stay out of that search.
+- In Czech, the texts about battlegrounds had the wrong preposition.
+
 ## 0.7.0 (2026-12-31)
 
 The addon now tracks your honor and your reputation with each faction, in a battleground your kills and honor take the place of gold, and at the maximum level honor or reputation takes the place of XP.

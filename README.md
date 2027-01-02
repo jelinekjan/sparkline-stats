@@ -17,19 +17,19 @@ Website: [sparklinestats.com](https://sparklinestats.com)
 - **Graphs:** XP, DPS with HPS and gold on the colour of the zone you were in, for your last 1, 4, 8 or 24 hours of play or for your whole history. Honor and reputation get graphs of their own while you gain them.
 - **Honor and reputation:** honor per hour, from kills and awarded, and reputation for each faction, with the time to the next standing.
 - **Battlegrounds:** your kills and your honor take the place of gold while you are in one. Only kills that gave honor count.
-- **Strip:** up to three wide charts that stay on the screen, each for its own 1, 4, 8 or 24 hours of play. You can switch on honor and reputation there too. Drag their edges to change their size.
+- **Strip:** up to three wide charts that stay on the screen, each for its own 1, 4, 8 or 24 hours of play. Click one to open it larger, alone with its zones. You can switch on honor and reputation there too. Drag their edges to change their size.
 - **Zone statistics:** time, XP, DPS and gold of the zones where you spend the most time.
 - **Party meter:** a bar for everyone in your party, raid or battleground group, with damage or with healing and dispels. The group's total stays after you leave, and a right-click reports it to party, guild, say or yell. On your own the meter shows your numbers.
 - **Scorecard:** two big numbers, XP and gold per hour, that you can read in the middle of a pull, and under them the factions you are gaining reputation with. A click opens the graphs.
 - **Session summary and fight log:** how your evening went, and your last 50 fights.
-- **Sharing:** your numbers to your group, guild or a chat channel, and your zones to your guild or group. Nothing is sent unless you choose it.
+- **Sharing:** your numbers to your group, guild or a chat channel, and your zones to your guild or group. From level 20 a new level goes to your guild by itself, in one line with your XP and gold per hour; you can switch that off in the settings. Nothing else is sent unless you choose it.
 - **Eleven languages:** English, German, Spanish (EU and Latin America), French, Italian, Brazilian Portuguese, Korean, Simplified and Traditional Chinese and Czech. The addon starts in the language of your game; you can pick another one in the settings. What it sends to other players is always in English.
 
 At the maximum level honor takes the place of XP, or reputation when you gained no honor.
 
 On Forever and Retail the game gives addons damage numbers once a fight is over, so that is when they appear. How every number is worked out is on the [help page](https://sparklinestats.com/help).
 
-The addon keeps its data in your game folder and sends nothing anywhere.
+What the addon saves stays in your game folder and never goes to me or to any server.
 
 ## Download and install
 
